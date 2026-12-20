@@ -1,8 +1,16 @@
-@"
-__pycache__/
-*.pyc
-venv/
-.env
+# Node / Vite
 frontend/node_modules/
 frontend/dist/
-"@ | Out-File -Encoding utf8 .gitignore
+dist/
+
+# Python
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+*.pyc
+
+# Env & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
